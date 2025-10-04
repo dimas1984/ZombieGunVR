@@ -1,0 +1,17 @@
+[Libraries]
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+MemoryCaptures/
+Build/
+Builds/
+.vs/
+.idea/
+*.csproj
+*.sln
+*.user
+*.unitypackage
+Packages/PackageCache/
+
